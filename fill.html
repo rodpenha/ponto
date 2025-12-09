@@ -1,0 +1,140 @@
+    <!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Preencher Registro</title>
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: #f0f0f0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .form {
+                background: white;
+                padding: 30px;
+                width: 350px;
+                border-radius: 12px;
+                box-shadow: 0 0 15px rgba(0,0,0,0.2);
+                text-align: center;
+            }
+
+            h1 {
+                font-size: 20px;
+                margin-bottom: 20px;
+                color: #d80000;
+            }
+
+            input {
+                width: 90%;
+                padding: 12px;
+                margin: 8px 0;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                font-size: 15px;
+            }
+
+            p {
+                margin-top: 20px;
+                font-weight: bold;
+            }
+
+            button {
+                margin-top: 20px;
+                width: 100%;
+                padding: 12px;
+                background: #007bff;
+                color: white;
+                border: none;
+                font-size: 16px;
+                border-radius: 8px;
+                cursor: pointer;
+            }
+
+            button:hover {
+                background: #0056b3;
+            }
+
+            .wrapper {
+        position: relative;
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .wrapper input {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+    }
+
+    .wrapper label {
+        position: absolute;
+        top: 50%;
+        left: 14px;
+        transform: translateY(-50%);
+        color: #888;
+        pointer-events: none;
+        transition: 0.2s ease;
+        background: white;
+        padding: 0 4px;
+    }
+    .wrapper input:focus + label,
+    .wrapper input:not(:placeholder-shown) + label {
+        top: -6px;
+        font-size: 12px;
+        color: #d80000;
+    }
+
+
+        </style>
+    </head>
+    <body>
+
+        <div class="form">
+            <h1>PREENCHA ATENTAMENTE</h1>
+
+        <!-- MATRÍCULA -->
+<div class="wrapper">
+    <input type="number" id="mat" placeholder=" " />
+    <label for="mat">Informe a matrícula</label>
+</div>
+
+<!-- HORÁRIO DE CHEGADA -->
+<div class="wrapper">
+    <input type="time" id="chegada" placeholder=" " />
+    <label for="chegada">Horário de chegada</label>
+</div>
+
+<!-- ALMOÇO (SAÍDA) -->
+<div class="wrapper">
+    <input type="time" id="almoçoS" placeholder=" " />
+    <label for="almoçoS">Saída para almoço</label>
+</div>
+
+<!-- ALMOÇO (RETONO) -->
+<div class="wrapper">
+    <input type="time" id="almoçoC" placeholder=" " />
+    <label for="almoçoC">Retorno do almoço</label>
+</div>
+
+<!-- HORÁRIO DE SAÍDA -->
+<div class="wrapper">
+    <input type="time" id="largou" placeholder=" " />
+    <label for="largou">Horário de saída</label>
+</div>
+
+<button onclick="enviar()">Enviar</button>
+        </div>
+
+        <script src="infos.js"></script>
+
+    </body>
+    </html>

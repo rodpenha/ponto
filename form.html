@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identificação</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form {
+            background: white;
+            margin-top: 40px;
+            width: 90%;
+            max-width: 360px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: red;
+            margin-bottom: 25px;
+            font-size: 22px;
+        }
+
+        .wrapper {
+            position: relative;
+            width: 100%;
+            margin: 14px 0;
+        }
+
+        .wrapper input {
+            width: 100%;
+            padding: 14px;
+            font-size: 15px;
+            border: 1px solid #aaa;
+            border-radius: 8px;
+            outline: none;
+            background: white;
+        }
+
+        .wrapper input:focus {
+            border-color: red;
+        }
+
+        .wrapper label {
+            position: absolute;
+            top: 50%;
+            left: 14px;
+            transform: translateY(-50%);
+            color: #777;
+            pointer-events: none;
+            transition: 0.2s ease;
+            background: white;
+            padding: 0 4px;
+        }
+
+        .wrapper input:focus + label,
+        .wrapper input:not(:placeholder-shown) + label {
+            top: -7px;
+            font-size: 12px;
+            color: red;
+        }
+
+        #res {
+            text-align: center;
+            margin-top: 10px;
+            height: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            font-size: 17px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            background: red;
+            color: white;
+            cursor: pointer;
+            margin-top: 12px;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: rgb(200, 0, 0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form">
+        <h1>Se identifique</h1>
+
+        <div class="wrapper">
+            <input type="text" id="user" placeholder=" ">
+            <label for="user">Usuário</label>
+        </div>
+
+        <div class="wrapper">
+            <input type="password" id="password" placeholder=" ">
+            <label for="password">Senha</label>
+        </div>
+
+        <p id="res"></p>
+
+        <button onclick="redirecionar()">ACESSAR</button>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>

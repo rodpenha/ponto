@@ -1,0 +1,63 @@
+    <!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Visualizar Registros</title>
+
+        <style>
+            body {
+                font-family: Arial;
+                background: #f2f2f2;
+                padding: 20px;
+            }
+
+            .registro {
+                background: white;
+                padding: 15px;
+                margin-bottom: 15px;
+                border-radius: 10px;
+                box-shadow: 0px 0px 10px #0002;
+            }
+
+            input {
+                width: 100%;
+                margin: 5px 0;
+                padding: 10px;
+                border: 1px solid #ccc;
+                border-radius: 6px;
+            }
+        </style>
+    </head>
+    <body>
+
+        <h1>Registros preenchidos</h1>
+
+        <div id="container"></div>
+
+        <script>
+            // Pega o array do localStorage
+            let registros = JSON.parse(localStorage.getItem("registros")) || [];
+
+            let container = document.getElementById("container");
+
+            registros.forEach(reg => {
+        let bloco = document.createElement("div");
+        bloco.className = "registro";
+
+        bloco.innerHTML = `
+            <input value="Matrícula: ${reg.matricula}" readonly>
+            <input value="Nome: ${reg.nome}" readonly>
+            <input value="Chegada: ${reg.chegada}" readonly>
+            <input value="Saída Almoço: ${reg.almocoS}" readonly>
+            <input value="Retorno Almoço: ${reg.almocoC}" readonly>
+            <input value="Saída: ${reg.largou}" readonly>
+        `;
+
+        container.appendChild(bloco);
+    });
+
+        
+        </script>
+
+    </body>
+    </html>
