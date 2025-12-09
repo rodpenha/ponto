@@ -1,4 +1,5 @@
 let matriculas = [
+     { matricula: 0.1, nome: "Robozinho teste" },
     { matricula: 325, nome: "Anderson Santos" },
     { matricula: 200, nome: "Claudionor Elias" },
     { matricula: 275, nome: "Daniele Silva" },
